@@ -1,0 +1,8 @@
+{
+  "name": "Psychological Questionnaire Builder",
+  "description": "A comprehensive WordPress plugin simulator and code generator to design, bulk-import, categorize, and execute psychological tests (NEO, Millon, Beck) with custom post types, classic editors, and advanced result charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
